@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swamy Traders - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet"> <!-- Link to Google Font -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif; /* Applying Roboto font */
+            line-height: 1.6;
+            font-size: 18px;
+            background-color: white; /* White background for body */
+        }
+
+        header {
+            background-color: white; /* White background for header */
+            color: black; /* Black text for header */
+            padding: 15px 0;
+            text-align: center;
+        }
+
+        header .logo {
+            display: inline-block;
+        }
+
+        header .logo h1 {
+            font-size: 3rem; /* Larger font for 'Swamy' */
+            color: #ff6600; /* Dark Orange for 'Swamy' */
+            display: inline;
+        }
+
+        header .logo h2 {
+            font-size: 3rem; /* Larger font for 'Traders' */
+            color: black; /* Black for 'Traders' */
+            display: inline;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            text-align: center;
+        }
+
+        nav ul li {
+            display: inline;
+            margin: 0 20px;
+        }
+
+        nav ul li a {
+            color: black;
+            text-decoration: none;
+            font-size: 1.5rem;
+            font-weight: 500; /* Slightly bold font */
+            transition: color 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: #ff9900; /* Lighter orange on hover */
+        }
+
+        .hero {
+            text-align: center;
+            background-color: #ffcc99; /* Light orange background for hero section */
+            padding: 60px 0;
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            color: #ff6600; /* Lighter orange for text */
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            padding: 30px 0;
+            background-color: #ffcc99; /* Light orange background for features section */
+        }
+
+        .feature {
+            text-align: center;
+            width: 30%;
+            padding: 20px;
+            background-color:  #fdb267; /* Lighter orange background for each feature */
+            border-radius: 8px;
+            transition: background-color 0.3s ease, transform 0.3s ease; /* Transition for smooth hover effect */
+        }
+
+        /* Hover effect for features */
+        .feature:hover {
+            background-color: #ff9900; /* Lighter orange when hovered */
+            transform: scale(1.05); /* Slight zoom effect */
+        }
+
+        .feature h3 {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            color: black; /* Black text for feature titles */
+        }
+
+        footer {
+            text-align: center;
+            background-color: #ff6600; /* Lighter orange footer */
+            color: white;
+            padding: 20px 0;
+            margin-top: 20px;
+        }
+
+        #map {
+            height: 350px;
+            width: 100%;
+            margin: 20px 0;
+        }
+
+        /* Add styles for images */
+        .image-gallery {
+            display: flex;
+            justify-content: space-around;
+            margin: 40px 0;
+        }
+
+        .image-gallery img {
+            width: 30%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .image-gallery img:hover {
+            transform: scale(1.05); /* Slight zoom effect on hover */
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Swamy</h1><h2> Traders</h2> <!-- 'Swamy' is in dark orange and 'Traders' is in black -->
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="payment.html">Payment</a></li> <!-- Payment link added -->
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h2>Your Trusted Supplier of Building Materials</h2>
+        <p>High-quality cement, M. Sand, building materials, and bore well pumps.</p>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section class="image-gallery">
+        <img src="cement.jpg" alt="Cement" /> <!-- Updated image source -->
+        <img src="block.jpg" alt="Blocks" /> <!-- Updated image source -->
+        <img src="bore wells.jpg" alt="Bore Well Pumps" /> <!-- Updated image source -->
+    </section>
+
+    <section class="features">
+        <div class="feature">
+            <h3>Same-Day Delivery</h3>
+            <p>Get your products delivered on the same day, right to your site!</p>
+        </div>
+        <div class="feature">
+            <h3>Quality Products</h3>
+            <p>We offer top-quality cement, M. Sand, and other building materials.</p>
+        </div>
+        <div class="feature">
+            <h3>Wide Range of Products</h3>
+            <p>Explore our variety of products for all your construction needs.</p>
+        </div>
+    </section>
+
+    <section class="map">
+        <h3>Find Us</h3>
+        <div id="map"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Swamy Traders, Coimbatore, Tamil Nadu</p>
+        <p>Contact: 073390 33375</p>
+    </footer>
+
+    <script>
+        function initMap() {
+            const location = { lat: 11.0005, lng: 77.0589 }; // Coimbatore coordinates (can be updated)
+            const map = new google.maps.Map(document.getElementById("map"), {
+                zoom: 15,
+                center: location,
+            });
+            const marker = new google.maps.Marker({
+                position: location,
+                map: map,
+                title: "Swamy Traders",
+            });
+        }
+    </script>
+
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+</body>
+</html>

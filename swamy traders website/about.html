@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swamy Traders | About Us</title>
+
+  <!-- Inline CSS -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      background: #004d40;
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+    }
+
+    .orange {
+      color: orange;
+    }
+
+    .black {
+      color: black;
+      text-shadow: 2px 2px 4px white;
+    }
+
+    section {
+      background: #fff;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    footer {
+      text-align: center;
+      background: #004d40;
+      color: white;
+      padding: 15px 0;
+    }
+
+    .button {
+      background: #00796b;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background: #004d40;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2em;
+      }
+
+      .container {
+        width: 95%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1><span class="orange">Swamy</span>  <span class="black">  Traders</span></h1>
+      <p>Wholesale Supplier of Cements, Fly Ash Bricks & Machines since 2015</p>
+    </div>
+  </header>
+
+  <!-- About Us Section -->
+  <section id="about" class="container">
+    <h2>About Us</h2>
+    <p><strong>Nature of Business:</strong> Retailer</p>
+    <p><strong>Legal Status:</strong> Proprietorship</p>
+    <p><strong>Annual Turnover:</strong> 0 - 40 L</p>
+    <p><strong>GST Number:</strong> 33BLXPK7095J1Z9</p>
+    <p><strong>Established:</strong> 2015</p>
+    <p><strong>Employees:</strong> 11 to 25 People</p>
+
+    <button class="button" onclick="showAlert()">Learn More</button>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 <span class="orange">Swamy</span> <span class="black">Traders</span> | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Inline JavaScript -->
+  <script>
+    function showAlert() {
+      alert("Thank you for wanting to know more about Swamy Traders. We have been providing quality products and services since 2015!");
+    }
+  </script>
+  
+</body>
+</html>

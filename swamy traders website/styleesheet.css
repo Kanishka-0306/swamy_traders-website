@@ -1,0 +1,36 @@
+body{
+   
+}
+.get{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(237, 139, 20);
+    transition: 2s;
+    display: flex;
+}
+.get:hover{
+    height: 50px;
+    width: 90px;
+   background-image: url(cof\ \(2\).jpg);
+    transform: rotate(360deg);
+}
+.copy{
+    height: 200px;
+    width: 200px;
+    background-color: blue;
+    transition: 2s;
+    display: flex;
+}
+.copy:hover{
+    height: 200px;
+    width: 200px;
+    background-image: url(cof\ \(2\).jpg);
+    transform: rotate(360deg);
+}
+table{
+    padding: 50px;
+    background-color: aquamarine;
+}
+.ai{
+    color: rgb(63, 219, 52);
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Swamy Traders | Products</title>
+
+  <!-- Inline CSS -->
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f4f4f4;
+      color: #333;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    header {
+      background: #004d40;
+      color: #fff;
+      padding: 30px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+    }
+
+    .orange {
+      color: orange;
+    }
+
+    .black {
+      color: black;
+      text-shadow: 2px 2px 4px white;
+    }
+
+    section {
+      background: #fff;
+      margin: 20px 0;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .products-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .product-card {
+      background: #e0f7fa;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      width: 30%;
+      text-align: center;
+    }
+
+    .product-card h3 {
+      color: #004d40;
+      margin-bottom: 15px;
+    }
+
+    .product-card p {
+      color: #333;
+    }
+
+    .button {
+      background: #00796b;
+      color: #fff;
+      padding: 10px 15px;
+      border-radius: 5px;
+      border: none;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .button:hover {
+      background: #004d40;
+    }
+
+    footer {
+      text-align: center;
+      background: #004d40;
+      color: white;
+      padding: 15px 0;
+    }
+
+    /* Mobile Responsiveness */
+    @media (max-width: 768px) {
+      .product-card {
+        width: 100%;
+        margin-bottom: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1><span class="orange">Swamy</span> <span class="black">Traders</span></h1>
+      <p>Wholesale Supplier of Cements, Fly Ash Bricks & Machines since 2015</p>
+    </div>
+  </header>
+
+  <!-- Products Section -->
+  <section id="products" class="container">
+    <h2>Our Products</h2>
+    <p>We offer a wide range of construction materials to cater to your needs:</p>
+    
+    <div class="products-list">
+      <div class="product-card">
+        <h3>Cement</h3>
+        <p>We supply high-quality cement brands such as Chettinad Maxcrete, ACC Suraksha, and Ultratech.</p>
+        <button class="button" onclick="showProductDetails('Cement')">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <h3>Fly Ash Bricks</h3>
+        <p>Lightweight and durable fly ash bricks for your construction projects.</p>
+        <button class="button" onclick="showProductDetails('Fly Ash Bricks')">View Details</button>
+      </div>
+
+      <div class="product-card">
+        <h3>Brick Making Machines</h3>
+        <p>Automatic and manual brick-making machines for producing solid bricks and concrete blocks.</p>
+        <button class="button" onclick="showProductDetails('Brick Making Machines')">View Details</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 <span class="orange">Swamy</span> <span class="black">Traders</span> | All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Inline JavaScript -->
+  <script>
+    function showProductDetails(product) {
+      alert("You are viewing more details about: " + product);
+    }
+  </script>
+  
+</body>
+</html>
